@@ -10,4 +10,4 @@ To further simplify teamwork and keep track of everyone's involvement, every tea
 | #21      | Database: Determine enviornment | Mihael |
 | #24      | Database: CRUD                  | Mihael |
 
-Since the project is currently in its early stages of development, the main focus has been set on creating GUI templates and database foundation on which the backend team (team members **Lucia **and **Paula**) will incorporate needed functionality. Although assignments have been given to one particular developer, all team members cooperated and gave their contribution to all issues.
+Since the project is currently in its early stages of development, the main focus has been set on creating GUI templates and database foundation on which the backend team (team members **Lucia** and **Paula**) will incorporate needed functionality. Although assignments have been given to one particular developer, all team members cooperated and gave their contribution to all issues.
