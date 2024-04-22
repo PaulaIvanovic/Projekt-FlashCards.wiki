@@ -5,7 +5,7 @@ A more detailed Work Breakdown Structure (WBS) will be available upon the comple
 
 
 ## PERT - Program Evaluation and Review Technique
-![PERT - Flash Cards-1](https://github.com/PaulaIvanovic/Projekt-FlashCards/assets/163010129/55e6608a-6b52-4ce0-86bd-082a4d765712)
+![PERT - Flash Cards-2](https://github.com/PaulaIvanovic/Projekt-FlashCards/assets/163010129/69d8b8f2-f8c7-4b0d-b119-0333d7d8283d)
 
 The PERT table is subject to modifications throughout the duration of the project.
 
