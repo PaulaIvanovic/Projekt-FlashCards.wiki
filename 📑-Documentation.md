@@ -12,7 +12,7 @@ A more detailed Work Breakdown Structure (WBS) will be available upon the comple
 ![Snimka_zaslona_2024-06-02_110718](https://github.com/PaulaIvanovic/Projekt-FlashCards/assets/163010129/72e6f8cb-53cc-41e2-ba34-ecadf971b94a)
 
 ### PERT diagram for GUI:
-![Snimka_zaslona_2024-06-02_110925](https://github.com/PaulaIvanovic/Projekt-FlashCards/assets/163010129/56b6d9f6-de0d-46d6-a20a-2dd4ce52fe03)
+![image](https://github.com/PaulaIvanovic/Projekt-FlashCards/assets/163010129/59109d4a-b14b-45b1-b32b-7203a1ce7f1a)
 
 The PERT table is subject to modifications throughout the duration of the project.
 
